@@ -1,0 +1,24 @@
+# Python environments, tools and caches created by setup.sh
+.venv*/
+bin/
+cache/
+tmp/
+.ffmpeg/
+.tools/
+
+# Repositories and models that setup.sh downloads
+cosmos-framework/
+Wan2.2/
+checkpoints/
+
+# Videos: inputs and generated results
+*.mp4
+outputs/
+
+# Logs
+*.log
+*.out
+
+# Python bytecode
+__pycache__/
+*.pyc
