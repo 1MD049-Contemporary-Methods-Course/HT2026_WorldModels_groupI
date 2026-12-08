@@ -1,0 +1,8 @@
+torch>=2.3
+torchvision
+transformers>=4.53
+av
+numpy
+pillow
+matplotlib
+lpips
